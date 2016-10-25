@@ -19,11 +19,11 @@ Example:
 
 ```css
 .c-header {
- /* header styles here */
+  /* header styles here */
 }
 
 .c-footer {
- /* footer styles here */
+  /* footer styles here */
 }
 ```
 
@@ -44,7 +44,7 @@ Example:
 ```
 ```css
 .o-article {
- /* article styles here */
+  /* article styles here */
 }
 ```
 
@@ -62,8 +62,8 @@ Example:
 ```
 ```css
 .u-container {
- max-width: 960px;
- margin-left: auto;
- margin-right: auto;
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
 }
 ```
