@@ -1,6 +1,3 @@
-# Ubyssey SASS Style Guide
-
-
 ## 1. Element Types
 
 There are three types of elements: components, objects, and utilities.
