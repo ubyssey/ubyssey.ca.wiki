@@ -117,3 +117,71 @@ Example:
 }
 ```
 
+## 4. Property organization
+
+CSS properties follow standard conventions and grouping patterns across all elements. This allows us to easily identify where styles are applied and improves readability.
+
+**Properties fall into five categories: structure, background, border, text, and extra.**
+
+*Below is a list of the most common properties and which categories they belong to:*
+
+```sass
+// Structure
+display
+padding-left
+padding-right
+padding-top
+padding-bottom
+margin-left
+margin-right
+margin-top
+margin-bottom
+width
+height
+flex
+
+// Background
+background
+background-color
+background-image
+background-size
+background-position
+background-repeat
+
+// Border
+border
+border-width
+border-size
+border-style
+border-radius
+
+// Text
+font-family
+font-size
+font-weight
+font-style
+color
+text-decoration
+text-transform
+line-height
+letter-spacing
+
+// Extra
+transform
+opacity
+z-index
+```
+
+### Conventions
+
+1. Don't use shortcuts over explicit properties
+```sass
+// Use this:
+padding-left: 1em;
+padding-right: 1em;
+padding-top: 2em;
+padding-bottom: 2em;
+
+// Instead of this:
+padding: 2em 1em;
+```
