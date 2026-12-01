@@ -1,1 +1,1 @@
-If you have any questions, please contact <webmaster@ubyssey<!--ajkdshlks-->.ca.> If you're already in *The Ubyssey*'s Slack workspace, head to the `#systems` channel; if you don't see it, let a Senior Systems Developer or Director of Masthead Operations know!
+If you have any questions, please contact [webmaster@ubyssey<!--ajkdshlks-->.ca](mailto:webmaster@ubyssey<!--ajkdshlks-->.ca). If you're already in *The Ubyssey*'s Slack workspace, head to the `#systems` channel; if you don't see it, let a Senior Systems Developer or Director of Masthead Operations know!
