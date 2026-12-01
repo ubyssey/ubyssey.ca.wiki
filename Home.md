@@ -1,0 +1,1 @@
+Welcome to the development wiki for *The Ubyssey*, UBC's campus newspaper! If you're interested in joining our team, check out our [hiring page](https://ubyssey.ca/join/).
