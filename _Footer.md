@@ -1,1 +1,0 @@
-If you have any questions ping @peter or @atsushi on Ubyssey slack!
